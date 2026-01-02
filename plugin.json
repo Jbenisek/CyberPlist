@@ -1,0 +1,11 @@
+{
+  "id": "cyber_plist",
+  "title": "CyberPlist",
+  "author": "CyberAxe (OutLandishlyCrafted)",
+  "description": "Play all animations in sequence like a playlist",
+  "icon": "playlist_play",
+  "version": "1.0.4",
+  "variant": "both",
+  "min_version": "4.0.0",
+  "website": "https://www.OutLandishlyCrafted.com"
+}
